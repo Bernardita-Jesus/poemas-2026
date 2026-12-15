@@ -1,7 +1,5 @@
 # Primavera
 
-![foto](./../0-recursos/primavera-01.jpg)
-
 ![foto](./../0-recursos/primavera-02.jpg)
 
 #### Domingo 27 de septiembre, primavera 2026
@@ -20,7 +18,7 @@ desenredándote,
 
 crédula entre lo vasto.
 
-![foto](./../0-recursos/primavera-03.jpg)
+![foto](./../0-recursos/primavera-07.jpg)
 
 #### miércoles 07 de octubre, primavera 2026
 
@@ -43,6 +41,8 @@ porque soy capaz de colorear tu vida,
 no me distingo entre mi devoción.
 
 Recolectaré todas las formas en las que me disipé.
+
+![foto](./../0-recursos/primavera-03.jpg)
 
 #### miercoles 14 de octubre, primavera 2026
 
@@ -68,6 +68,8 @@ enraizarme,
 
 desenredarme.
 
+![foto](./../0-recursos/primavera-08.jpg)
+
 #### Viernes 16 de octubre, primavera 2026
 
 Quiero que mis deseos sean certezas, 
@@ -81,6 +83,8 @@ Entonces te advierto
 que mis ideas son puras 
 
 y resuenan en mí.
+
+![foto](./../0-recursos/primavera-01.jpg)
 
 #### Lunes 30 de noviembre, primavera 2026
 
