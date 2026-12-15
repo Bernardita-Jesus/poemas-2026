@@ -128,7 +128,7 @@ mientras intento memorizar esta trenza.
 
 #### Martes 08 de diciembre, primavera 2026
 
-Cada dispersión se hacer propia, 
+Cada dispersión se hace propia, 
 
 lo escojo como propio, 
 
