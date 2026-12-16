@@ -166,6 +166,8 @@ tal vez es egoísta creer.
 
 He atravesado esta metamorfosis,
 
-que me sustenta este designio,
+que sustenta este designio,
 
-pero no puedo conciliar la idea.
+pero no puedo conciliar la idea;
+
+espero volverme fe.
